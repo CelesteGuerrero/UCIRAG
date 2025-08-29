@@ -1,0 +1,67 @@
+---
+title: ""
+format:
+  html: 
+   toc: true
+   toc-title: "Indice"
+   toc-depth: 3
+editor: visual
+execute: 
+ warning: false
+ message: false
+---
+
+## UNIDAD CENTINELA : "HOSPITAL DR. HUMBERTO J. NOTTI"
+
+## Introducción
+
+Las infecciones respiratorias agudas (IRA) representan una importante causa de morbimortalidad, especialmente en niñas y niños menores de cinco años, con mayor impacto en los menores de dos años, en adultos mayores y en personas con enfermedades preexistentes. La vigilancia integrada de virus respiratorios con potencial epidémico y pandémico, como SARS-CoV-2, Influenza, virus sincicial respiratorio (VSR) y otros, resulta esencial para caracterizar la situación epidemiológica, detectar eventos inusuales y aplicar oportunamente medidas de prevención y control. Cada año, estos virus circulan con distinta intensidad en las diferentes regiones del país, provocando cuadros de IRA de gravedad variable. La Organización Mundial de la Salud recomienda la implementación de sistemas de vigilancia centinela de hospitalizaciones por Infección Respiratoria Aguda Grave (IRAG), integrados con el componente de laboratorio, para la detección oportuna de virus respiratorios con potencial epidémico y pandémico. En este contexto, este análisis se plantea con el objetivo de describir la epidemiología de las IRAG en la población pediátrica consultante en el hospital Dr. H. Notti de la provincia de Mendoza durante un período de más de un año, aportando datos que contribuyan a producir información para la toma de decisiones basadas en evidencia. La vigilancia centinela de IRAG en Mendoza se desarrolla a través de una Unidad Centinela Provincial que cuenta con un componente pediátrico en el Hospital Dr. Notti y un componente adulto en el Hospital Luis Lagomaggiore, que atiende pacientes adultos y mujeres embarazadas. El Hospital Dr. Humberto Notti es una institución pediátrica polivalente de alta complejidad, especializada en la atención de pacientes agudos y crónicos, y constituye el hospital de referencia de la Región de Cuyo. El mismo atiende a la patología proveniente del Gran Mendoza y a la patología pediátrica regional de otras provincias que conforman la región de Cuyo.
+
+```{r}
+#| echo: false
+#| warning: false
+
+source("scripts/importaciondatos.R")
+source("scripts/mapa_efectores.R")
+source("scripts/semanasepidemiologicas.R")
+
+```
+
+```{r}
+#| echo: false
+
+
+mapa_efectores
+
+```
+
+## **Objetivo general**
+
+Caracterizar a través de variables epidemiológicas, clínicas y del diagnóstico etiológico los casos de IRAG e IRAG extendida (IRAGe) en pacientes pediátricos del Hospital Dr. Notti de la provincia de Mendoza, desde la semana epidemiológica (SE) 23 de 2024 a la SE 34 de 2025.
+
+## **Objetivos específicos**
+
+-   Determinar la frecuencia y distribución temporal (por SE) de los casos de IRAG e IRAGe.
+
+-   Analizar la distribución por grupo etario de los casos totales de IRAG e IRAGe.
+
+-   Caracterizar la presencia de comorbilidades y la evolución de los casos de IRAG e IRAGe.
+
+-   Definir la frecuencia absoluta y relativa y la distribución temporal (por SE) de los agentes etiológicos priorizados (VSR, SARS CoV-2, Flu)
+
+-   Analizar la cobertura y calidad del dato de vacunación (antigripal \< 2 años, vacuna materna contra VSR y antigripal materna), en casos de IRAG e IRAGe notificados en el SNVS.
+
+-   Caracterizar la demanda asistencial y el impacto en la ocupación de camas de internación general pediátrica y terapia intensiva pediátrica y/o neonatal.
+
+## **DATOS EPIDEMIOLÓGICOS DEL HOSPITAL NOTTI**
+
+El siguiente gráfico muestra los casos totales (IRAG e IRAGe) correspondientes a la estrategia centinela de Infecciones respiratorias agudas graves del hospital Dr.H. Notti, durante las semanas epidemiológicas 23 del año 2024 a 34 del año 2025. En ambos periodos (2024-2025) la mayor cantidad de casos se reportaron en la SE33.
+
+```{r}
+#| echo: false
+
+
+
+Gráfico_interactivo_2
+
+```
